@@ -1,5 +1,4 @@
-# sequential pipelines using chaining
-# sequential pipelines using chaining       
+# sequential pipelines   
 import os
 import string   
 
@@ -16,7 +15,7 @@ template1 = PromptTemplate(
     input_variables=['topic']
 )
 
-# 1st prompt -> five line summary
+# 2st prompt -> five line summary
 template2 = PromptTemplate(
     template='Write a five line summary of {topic}',
     input_variables=['topic']

@@ -1,6 +1,6 @@
 # pdf reader application
 import os
-import tempfile 
+import tempfile  # it is so that we can fetch data immidiately. It does not exist really.
 
 import streamlit as st
 from dotenv import load_dotenv

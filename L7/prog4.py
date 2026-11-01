@@ -18,8 +18,9 @@ model = ChatGoogleGenerativeAI(model="gemini-3.6-flash", api_key=os.getenv("GOOG
 
 parser = StrOutputParser()
 
+################ DOUBT
+# defining the structured schema
 class Feedback(BaseModel):
-
     sentiment: Literal['positive', 'negative'] = Field(description='Give the sentiment of the feedback')
 
 parser2 = PydanticOutputParser(pydantic_object=Feedback)
@@ -53,3 +54,6 @@ chain = classifier_chain | branch_chain
 print(chain.invoke({'feedback': 'This is a not beautiful phone'}))
 
 chain.get_graph().print_ascii()
+
+####################### DOUBT
+# 1. Use of pydantic Schema

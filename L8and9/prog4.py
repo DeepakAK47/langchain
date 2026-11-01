@@ -29,7 +29,7 @@ chain = RunnableSequence(
     prompt1,
     model,
     parser,
-    RunnableLambda(lambda joke: {"text": joke}),
+    RunnableLambda(lambda joke: {"text": joke}),  # here runnable again  convert the input in disired form of the input for the model
     prompt2,
     model,
     parser,
