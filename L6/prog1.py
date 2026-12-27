@@ -1,4 +1,4 @@
-# usie of chain concept in LangChain using Google GenAI client library
+# use of chain concept in LangChain using Google GenAI client library
 import os
 import string
 
