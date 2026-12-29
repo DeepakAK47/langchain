@@ -33,7 +33,7 @@ vectorstore = Chroma.from_documents(
     documents=chunks,
     embedding=embeddings,
     collection_name="my_collection",
-    persist_directory="./chroma_db"  # Data saved here [citation:1][citation:14]
+    persist_directory="./chroma_db"  # embeddings saved here [citation:1][citation:14]
 )
 
 # Step 5: Create retriever

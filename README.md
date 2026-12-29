@@ -93,7 +93,7 @@ The lessons are organized chronologically in folders named `L3` through `L17`. E
 
 ---
 
-## L12 — Vector Stores with Chroma
+## L12 — Vector Stores 
 
 - Create embeddings with `GoogleGenerativeAIEmbeddings`
 - Store and retrieve document chunks with Chroma
