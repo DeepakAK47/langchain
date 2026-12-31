@@ -2,21 +2,53 @@
 
 A structured, hands-on repository documenting my learning path through LangChain — from basic LLM interactions to retrieval-augmented generation (RAG), vector stores, and tool calling.
 
-## L3 — LLM & Chat Model Basics
+## 📁 Repository Structure
+
+ -  Day 3 — LLM and chat model integrations
+ -  Day 4 — Chatbot and Streamlit UI examples
+ -  Day 5 — TypedDict, JSON, and Pydantic structured output
+ -  Day 6 — Output parsers
+ -  Day 7 — Chains
+ -  Day 8–Day 9 — Runnables
+ -  Day 10 — Document loaders
+ -  Day 11 — Text splitters
+ -  Day 12 — Chroma vector store and RAG
+ -  Day 13–Day 16 — Retrieval and search
+ -  Day 17 — Tool calling
+ -  Day 18 — Modern Agent API
+ -  Day 19 — Local models with Ollama
+
+## Day 1 — Setup
+
+- Install Python 3.11
+- Create and activate a Python virtual environment
+- Install LangChain and supporting packages
+- Configure API keys and environment variables
+- Verify the setup by running a basic Python script
+
+## Day 2 — LangChain & AI Basics
+
+- Understand LLMs, chat models, prompts, and embeddings
+- Learn the difference between completion-style and chat-based interactions
+- Understand LangChain models, messages, chains, prompts, and tools
+- Explore API calls and handling model responses
+- Review the basic project structure and virtual environment workflow
+
+## Day 3 — LLM & Chat Model Basics
 
 - Interact with LLMs (completion-style models)
 - Interact with ChatModels (message-based models)
 
 ---
 
-## L4 — Chatbot & Streamlit UI
+## Day 4 — Chatbot & Streamlit UI
 
 - Built a conversational chatbot using Gemini API
 - Built a Streamlit UI for summarizing input text
 
 ---
 
-## L5 — Structured Data with TypedDict & Pydantic
+## Day 5 — Structured Data with TypedDict & Pydantic
 
 - Used `TypedDict` to convert unstructured data into dictionary format
 - Used `Pydantic` to validate and structure data
@@ -24,7 +56,7 @@ A structured, hands-on repository documenting my learning path through LangChain
 
 ---
 
-## L6 — Output Parsers
+## Day 6 — Output Parsers
 
 - `JsonOutputParser` — parse JSON responses using chains
 - `PydanticOutputParser` — validate and parse into Pydantic models
@@ -33,7 +65,7 @@ A structured, hands-on repository documenting my learning path through LangChain
 
 ---
 
-## L7 — Chains
+## Day 7 — Chains
 
 - Simple chain
 - Sequential chain
@@ -42,7 +74,7 @@ A structured, hands-on repository documenting my learning path through LangChain
 
 ---
 
-## L8 & L9 — Runnables
+## Day 8–Day 9 — Runnables
 
 - `RunnablePassthrough` — forward input unchanged
 - `RunnableSequence` — chain Runnables sequentially
@@ -52,7 +84,7 @@ A structured, hands-on repository documenting my learning path through LangChain
 
 ---
 
-## L10 — Document Loaders
+## Day 10 — Document Loaders
 
 - `TextLoader` — load `.txt` files
 - `PyPDFLoader` — load `.pdf` files with page metadata
@@ -61,7 +93,7 @@ A structured, hands-on repository documenting my learning path through LangChain
 
 ---
 
-## L11 — Text Splitters
+## Day 11 — Text Splitters
 
 - **Length-based** — split by character or token count
 - **Text-based** — split by paragraph/sentence boundaries
@@ -70,7 +102,7 @@ A structured, hands-on repository documenting my learning path through LangChain
 
 ---
 
-## L12 — Vector Stores 
+## Day 12 — Vector Stores
 
 - Create embeddings with `GoogleGenerativeAIEmbeddings`
 - Store and retrieve document chunks with Chroma
@@ -79,7 +111,7 @@ A structured, hands-on repository documenting my learning path through LangChain
 
 ---
 
-## L13–L16 — Retrieval & Search
+## Day 13–Day 16 — Retrieval & Search
 
 - Retrieve information from Wikipedia with `WikipediaRetriever`
 - Search the web with DuckDuckGo tools
@@ -87,7 +119,7 @@ A structured, hands-on repository documenting my learning path through LangChain
 
 ---
 
-## L17 — Tool Calling
+## Day 17 — Tool Calling
 
 - Define tools with the `@tool` decorator
 - Bind custom tools to a Gemini chat model
@@ -96,34 +128,26 @@ A structured, hands-on repository documenting my learning path through LangChain
 
 ---
 
-## L18 — Modern Agent API
+## Day 18 — Modern Agent API
 
 - Use the modern LangChain agent API
 - Create agents with custom tools and system prompts
 - Invoke agents with user messages
 - Extract and display the final response
 
+---
+
+## Day 19 — Local Models with Ollama
+
+- Run local models through the Ollama REST API
+- Use the Ollama Python client
+- Connect a local model to LangChain with `ChatOllama`
+- Compare direct API, wrapper library, and LangChain integration approaches
 
 ---
 
-Python 3.11 is used throughout this langchain learning path.
+Python 3.11 is used throughout this LangChain learning journey.
 
-## 📁 Repository Structure
-
-```text
-L3/       LLM and chat model integrations
-L4/       Chatbot and Streamlit UI examples
-L5/       TypedDict, JSON, and Pydantic structured output
-L6/       Output parsers
-L7/       Chains
-L8and9/   Runnables
-L10/      Document loaders
-L11/      Text splitters
-L12/      Chroma vector store and RAG
-L13to16/  Retrieval and search
-L17/      Tool calling
-L18/      Modern Agent API
-```
 
 
 
