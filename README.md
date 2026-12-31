@@ -148,21 +148,6 @@ L17/      Tool calling
 L18/      Modern Agent API
 ```
 
-The repository also includes lesson-specific virtual environments and sample data. These are kept alongside the lessons for experimentation; a fresh environment is recommended for new setups.
 
----
 
-## 🛠 Tech Stack
-
-| Category | Tools |
-| :--- | :--- |
-| **Language** | Python 3.11 |
-| **Framework** | LangChain |
-| **LLM Provider** | Google Gemini API |
-| **Embeddings** | `gemini-embedding-001` |
-| **Vector Stores** | FAISS, Chroma |
-| **Retrieval** | Wikipedia, DuckDuckGo |
-| **UI** | Streamlit |
-| **Validation** | Pydantic, TypedDict |
-| **Environment** | python-dotenv |
 
