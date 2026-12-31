@@ -2,29 +2,6 @@
 
 A structured, hands-on repository documenting my learning path through LangChain — from basic LLM interactions to retrieval-augmented generation (RAG), vector stores, and tool calling.
 
-The lessons are organized chronologically in folders named `L3` through `L17`. Each folder contains small Python examples focused on a specific LangChain concept.
-
----
-
-## 📚 Table of Contents
-
-- [L3 — LLM & Chat Model Basics](#l3--llm--chat-model-basics)
-- [L4 — Chatbot & Streamlit UI](#l4--chatbot--streamlit-ui)
-- [L5 — Structured Data with TypedDict & Pydantic](#l5--structured-data-with-typeddict--pydantic)
-- [L6 — Output Parsers](#l6--output-parsers)
-- [L7 — Chains](#l7--chains)
-- [L8 & L9 — Runnables](#l8--l9--runnables)
-- [L10 — Document Loaders](#l10--document-loaders)
-- [L11 — Text Splitters](#l11--text-splitters)
-- [L12 — Vector Stores with Chroma](#l12--vector-stores-with-chroma)
-- [L13–L16 — Retrieval & Search](#l13l16--retrieval--search)
-- [L17 — Tool Calling](#l17--tool-calling)
-- [Getting Started](#-getting-started)
-- [Repository Structure](#-repository-structure)
-- [Tech Stack](#-tech-stack)
-
----
-
 ## L3 — LLM & Chat Model Basics
 
 - Interact with LLMs (completion-style models)
